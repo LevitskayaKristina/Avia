@@ -139,7 +139,7 @@ class AviaSoulsTest {
         Assertions.assertArrayEquals(expected, actual);
     }
     @Test
-    public void testSortOneTicketsNew() {
+    public void testSortTicketsNew() {
         AviaSouls manager = new AviaSouls();
         Ticket ticket1 = new Ticket("MSK", "RND", 5000, 11, 13);
         Ticket ticket2 = new Ticket("MSK", "RND", 6000, 15, 17);
